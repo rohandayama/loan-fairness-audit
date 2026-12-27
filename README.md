@@ -117,3 +117,7 @@ What I took from this:
 - **Small groups.** Groups with fewer than 300 test applicants were left out of the gap metrics, so this says little about Native American, Pacific Islander, or multi-race applicants. About 16% of applications have race "not available" and aren't part of the comparisons either.
 - **One state, one year, home purchases only.** Results could look different for refinances, other states, or other years.
 - **Race only for mitigation.** I only mitigated by race. Fixing one attribute doesn't guarantee anything for the others.
+
+---
+
+This project was built with help from AI (Claude).
