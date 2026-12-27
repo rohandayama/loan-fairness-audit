@@ -6,7 +6,7 @@ under data/, so re-running is quick.
 
 import argparse
 
-from src import data
+from src import data, eda
 
 
 def main(rebuild: bool = False) -> None:
@@ -14,6 +14,9 @@ def main(rebuild: bool = False) -> None:
     data.download_hmda()
     df = data.load_clean(rebuild=rebuild)
     print(f"Clean table: {df.shape[0]:,} rows x {df.shape[1]} columns")
+
+    # 2. Exploratory analysis (training split only)
+    eda.run_eda(df)
 
 
 if __name__ == "__main__":
