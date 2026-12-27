@@ -1,0 +1,29 @@
+# secrets
+.env
+
+# data (raw downloads and processed tables)
+data/
+*.csv
+*.parquet
+
+# results: only the plots (*.png) go in the repo
+results/*
+!results/*.png
+
+# model files
+models/
+*.pkl
+*.joblib
+
+# python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# virtual environments
+.venv/
+venv/
+env/
+
+# os
+.DS_Store

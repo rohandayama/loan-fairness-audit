@@ -1,0 +1,11 @@
+# numpy < 2 because the local Python is an Intel (x86_64) build; newer
+# versions are fine on a native arm64 / Linux Python.
+numpy>=1.26,<2
+pandas>=2.2,<2.3
+scipy>=1.11,<1.14
+pyarrow>=14,<18
+scikit-learn>=1.4,<1.6
+fairlearn>=0.10
+matplotlib>=3.8,<3.10
+requests>=2.31
+python-dotenv>=1.0
